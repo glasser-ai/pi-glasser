@@ -1,0 +1,27 @@
+{
+  "name": "@glasser-ai/pi-glasser",
+  "version": "0.1.0",
+  "description": "Glasser for Pi: search, price and run 2,700+ paid data APIs (people, companies, SEO, web, social, markets) through one account. Sign in from Pi; pay per call.",
+  "keywords": ["pi-package", "pi-extension", "glasser", "mcp", "data", "enrichment", "seo", "search"],
+  "license": "MIT",
+  "author": {
+    "name": "Glasser",
+    "url": "https://glasser.ai"
+  },
+  "homepage": "https://github.com/glasser-ai/pi-glasser#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glasser-ai/pi-glasser.git"
+  },
+  "bugs": "https://github.com/glasser-ai/pi-glasser/issues",
+  "type": "module",
+  "files": ["extensions", "skills", "assets", "README.md", "CHANGELOG.md", "LICENSE"],
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"],
+    "image": "https://raw.githubusercontent.com/glasser-ai/pi-glasser/main/assets/logo.png"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
