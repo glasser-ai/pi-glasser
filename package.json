@@ -1,5 +1,5 @@
 {
-  "name": "@glasser-ai/pi-glasser",
+  "name": "pi-glasser",
   "version": "0.1.0",
   "description": "Glasser for Pi: search, price and run 2,700+ paid data APIs (people, companies, SEO, web, social, markets) through one account. Sign in from Pi; pay per call.",
   "keywords": ["pi-package", "pi-extension", "glasser", "mcp", "data", "enrichment", "seo", "search"],

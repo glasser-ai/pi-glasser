@@ -12,8 +12,10 @@ and pays per call. You do not sign up with each vendor.
 ## Install
 
 ```bash
-pi install git:github.com/glasser-ai/pi-glasser
+pi install npm:pi-glasser
 ```
+
+Or from this repository: `pi install git:github.com/glasser-ai/pi-glasser`.
 
 Then sign in once, in a Pi session:
 
@@ -30,7 +32,7 @@ Ask Pi to check your Glasser balance to confirm the connection. This check is fr
 - "With Glasser, compare the organic traffic and top keywords of notion.so and coda.io."
 - "Find recent news about Anthropic with Glasser and cite the sources."
 
-To try the package for one session without installing it: `pi -e git:github.com/glasser-ai/pi-glasser`.
+To try the package for one session without installing it: `pi -e npm:pi-glasser`.
 
 ## What it adds
 
@@ -89,9 +91,9 @@ Pi Roam reads MCP servers from its own Settings, not from Pi CLI packages. In a 
 ## Manage
 
 ```bash
-pi list                                        # installed packages
-pi update --extensions                         # update
-pi remove git:github.com/glasser-ai/pi-glasser # uninstall
+pi list                  # installed packages
+pi update --extensions   # update
+pi remove npm:pi-glasser # uninstall
 ```
 
 ## Support
