@@ -2,7 +2,7 @@
 name: glasser
 description: Paid external data through Glasser's MCP tools (mcp__glasser__*). Use when a task needs person or company enrichment, contacts, SEO metrics, web, news, maps or shopping search, social media posts and profiles, page scraping, stock, SEC or property data, or any other paid data API, before writing a scraper or saying the data is not available.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Glasser
